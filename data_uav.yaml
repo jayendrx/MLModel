@@ -1,0 +1,20 @@
+# data_uav.yaml — Dataset configuration for YOLOv8 UAV SAR training
+# Absolute paths so this file works regardless of working directory.
+
+path: D:/MLModel/search-and-rescue-2   # root dataset directory
+
+train: train/images
+val:   valid/images
+test:  test/images
+
+# Number of classes
+nc: 6
+
+# Class names (index matches YOLO label IDs)
+names:
+  0: Running
+  1: Walking
+  2: laying_down      # PRIORITY — incapacitated victim
+  3: not_defined      # ambiguous / occluded
+  4: seated
+  5: stands
